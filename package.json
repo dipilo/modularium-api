@@ -1,0 +1,21 @@
+{
+  "name": "modularium",
+  "version": "0.4.0",
+  "description": "Type definitions for the Modularium plugin API",
+  "types": "modularium.d.ts",
+  "main": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dipilo/modularium-api.git"
+  },
+  "keywords": [
+    "modularium",
+    "minecraft",
+    "modpack",
+    "plugin"
+  ],
+  "license": "MIT",
+  "files": [
+    "modularium.d.ts"
+  ]
+}
